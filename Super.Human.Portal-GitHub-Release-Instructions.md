@@ -1,6 +1,11 @@
 1. Update the CHANGELOG.MD file
 
-2. Update the version in pom.xml removing the -SNAPSHOT suffix and commit
+2. Update the version in pom.xml removing the -SNAPSHOT suffix and commit. Push the branch you are working on:
+```
+git add Super.Human.Portal_Royale/pom.xml
+git commit -m "Update pom.xml for release"
+git push
+```
 
 3. Create a new annotated tag, either by using GitHub UI or by invoking a git command:
 ```
