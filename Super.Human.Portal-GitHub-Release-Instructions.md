@@ -18,3 +18,6 @@ git push --tags origin
 
 5. When you're ready, publish the release
 6. Bump the version in pom.xml, restore the -SNAPSHOT suffix, and commit
+
+
+To do a full release, see the instructions [here](https://github.com/Moonshine-IDE/Super.Human.Portal/tree/main/release).
